@@ -1,0 +1,15 @@
+transaction_id,date,category,description,amount,payment_method
+E001,2026-01-01,Food,Lunch,250,Cash
+E002,2026-01-02,Transport,Bus ticket,100,UPI
+E003,2026-01-03,Stationery,Notebook,150,UPI
+E004,2026-01-04,Food,Dinner,450,Card
+E005,2026-01-05,Equipment,Mouse,750,Card
+E006,2026-01-06,Transport,Auto fare,200,Cash
+E007,2026-01-07,Food,Breakfast,120,UPI
+E008,2026-01-08,Stationery,Pens,90,Cash
+E009,2026-01-09,Equipment,Keyboard,1200,Card
+E010,2026-01-10,Food,Lunch,300,UPI
+E011,2026-01-11,Transport,Bus ticket,100,UPI
+E012,2026-01-12,Food,Dinner,200,Cash
+E013,2026-01-13,Stationery,Files,200,UPI
+E014,2026-01-14,Food,Snacks,180,Cash
